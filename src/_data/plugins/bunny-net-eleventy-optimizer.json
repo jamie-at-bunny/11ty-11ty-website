@@ -1,0 +1,5 @@
+{
+	"npm": "@bunny.net/eleventy-optimizer",
+	"author": "bunnydotnet",
+	"description": "Gives every image a srcset resized and converted at the edge by Bunny Optimizer"
+}
