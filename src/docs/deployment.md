@@ -49,6 +49,9 @@ hosts:
   - name: CloudRay
     url: https://cloudray.io/articles/how-to-deploy-your-eleventy-website
     screenshotSize: medium
+  - name: bunny.net
+    url: https://bunny.net/docs/storage/static-site-hosting/eleventy
+    screenshotSize: medium
   - name: DeployHQ
     url: https://www.deployhq.com/
     screenshotSize: medium
